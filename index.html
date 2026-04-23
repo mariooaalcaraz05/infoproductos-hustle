@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infoproductos — SEO & Meta Ads para negocios locales</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --green-dark:#0d4f2e;--green-mid:#16803a;--green-light:#22c55e;
+    --green-pale:#f0fdf4;--green-border:#bbf7d0;
+    --black:#0a0a0a;--gray-dark:#374151;--gray-mid:#6b7280;
+    --gray-light:#f9fafb;--white:#fff;--border:#e5e7eb;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:80px 32px 120px}
+  .top-bar{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);z-index:10}
+  .brand{font-weight:900;letter-spacing:2px;font-size:.9rem}
+  .brand span{color:var(--green-mid)}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:var(--green-pale);border:1px solid var(--green-border);color:var(--green-mid);font-size:.72rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:20px}
+  .pill::before{content:"●";font-size:.55rem;color:var(--green-light)}
+  h1{font-size:clamp(2.6rem,5.5vw,4.2rem);font-weight:900;letter-spacing:-1.8px;line-height:1.05;margin:26px 0 22px}
+  h1 em{font-style:normal;color:var(--green-mid)}
+  .lede{font-size:1.15rem;color:var(--gray-mid);line-height:1.7;max-width:640px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:60px}
+  .card{border:1.5px solid var(--border);border-radius:16px;padding:36px;background:var(--white);text-decoration:none;color:inherit;transition:all .2s;display:flex;flex-direction:column;gap:20px;position:relative;overflow:hidden}
+  .card:hover{border-color:var(--green-mid);transform:translateY(-4px);box-shadow:0 20px 50px rgba(22,128,58,.12)}
+  .card-head{display:flex;align-items:center;justify-content:space-between}
+  .card-num{font-size:.68rem;font-weight:800;letter-spacing:2px;color:var(--gray-mid);text-transform:uppercase}
+  .card-badge{font-size:.68rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--green-pale);color:var(--green-mid);border:1px solid var(--green-border);padding:4px 10px;border-radius:20px}
+  .card h2{font-size:1.9rem;font-weight:900;letter-spacing:-.6px;line-height:1.1}
+  .card h2 span{color:var(--green-mid)}
+  .card p{font-size:.95rem;color:var(--gray-mid);line-height:1.65}
+  .card-stats{display:flex;gap:0;border-top:1px solid var(--border);padding-top:20px;margin-top:auto}
+  .cs{flex:1;border-right:1px solid var(--border);padding-right:14px}
+  .cs:last-child{border-right:none;padding-left:14px;padding-right:0}
+  .cs-num{font-size:1.3rem;font-weight:900;color:var(--black);line-height:1}
+  .cs-num span{color:var(--green-mid);font-size:.9rem}
+  .cs-lbl{font-size:.7rem;color:var(--gray-mid);margin-top:3px;letter-spacing:.3px}
+  .card-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green-mid);color:#fff;padding:14px 24px;border-radius:9px;font-weight:800;font-size:.88rem;width:fit-content}
+  .card:hover .card-cta{background:var(--green-dark)}
+  .card-cta::after{content:"→"}
+  .bundle{margin-top:22px;background:var(--green-dark);border-radius:16px;padding:36px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+  .bundle-l h3{font-size:1.4rem;font-weight:900;letter-spacing:-.4px;margin-bottom:8px}
+  .bundle-l p{color:#86efac;font-size:.92rem;line-height:1.6;max-width:520px}
+  .bundle-price{text-align:right}
+  .bp-was{color:#86efac;font-size:.85rem;text-decoration:line-through;opacity:.7}
+  .bp-now{font-size:2rem;font-weight:900;color:#fff}
+  .bp-save{font-size:.78rem;color:var(--green-light);font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
+  .footer-note{margin-top:80px;padding-top:32px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:.78rem;color:var(--gray-mid);flex-wrap:wrap;gap:12px}
+  @media(max-width:720px){
+    .grid{grid-template-columns:1fr}
+    .wrap{padding:48px 20px 80px}
+  }
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="brand">HUSTLE <span>MOVEMENT</span> / ACADEMY</div>
+  <div class="pill">2 Infoproductos</div>
+</div>
+<div class="wrap">
+  <div class="pill">Formación premium · Negocios locales</div>
+  <h1>Domina el canal que<br><em>te trae clientes de verdad.</em></h1>
+  <p class="lede">Dos cursos digitales, 15 módulos cada uno, con calculadoras, plantillas y casos reales. Sin tecnicismos. Sin fluff. Pensados para dueños de negocios locales que quieren dejar de depender del boca a boca.</p>
+
+  <div class="grid">
+    <a class="card" href="curso-seo.html">
+      <div class="card-head">
+        <span class="card-num">01 · SEO LOCAL</span>
+        <span class="card-badge">Más vendido</span>
+      </div>
+      <h2>Aparecer primero en <span>Google</span> cuando te buscan</h2>
+      <p>De cero a ranking. Cómo posicionar tu negocio local en Google, Maps y en las respuestas de ChatGPT. Sin pagar anuncios.</p>
+      <div class="card-stats">
+        <div class="cs"><div class="cs-num">15</div><div class="cs-lbl">Módulos</div></div>
+        <div class="cs"><div class="cs-num">+40</div><div class="cs-lbl">Recursos</div></div>
+        <div class="cs"><div class="cs-num">197<span>€</span></div><div class="cs-lbl">Acceso vitalicio</div></div>
+      </div>
+      <span class="card-cta">Empezar curso SEO</span>
+    </a>
+
+    <a class="card" href="curso-meta.html">
+      <div class="card-head">
+        <span class="card-num">02 · META ADS</span>
+        <span class="card-badge">Nuevo</span>
+      </div>
+      <h2>Anuncios en <span>Meta</span> que traen clientes reales</h2>
+      <p>De 0€ a tu primera campaña rentable. Pixel, públicos, creativos, optimización y escalado. Aprende a gastar menos y vender más.</p>
+      <div class="card-stats">
+        <div class="cs"><div class="cs-num">15</div><div class="cs-lbl">Módulos</div></div>
+        <div class="cs"><div class="cs-num">+35</div><div class="cs-lbl">Recursos</div></div>
+        <div class="cs"><div class="cs-num">197<span>€</span></div><div class="cs-lbl">Acceso vitalicio</div></div>
+      </div>
+      <span class="card-cta">Empezar curso Meta Ads</span>
+    </a>
+  </div>
+
+  <div class="bundle">
+    <div class="bundle-l">
+      <h3>Pack completo · SEO + Meta Ads</h3>
+      <p>Los dos canales que cualquier negocio local necesita. Orgánico + pagado, trabajando juntos. Ahorras 97€ y desbloqueas una masterclass extra de integración.</p>
+    </div>
+    <div class="bundle-price">
+      <div class="bp-was">394€</div>
+      <div class="bp-now">297€</div>
+      <div class="bp-save">Ahorras 97€</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <div>© HUSTLE MOVEMENT ACADEMY · Formación para negocios locales</div>
+    <div>Acceso vitalicio · Actualizaciones incluidas · Garantía 14 días</div>
+  </div>
+</div>
+</body>
+</html>

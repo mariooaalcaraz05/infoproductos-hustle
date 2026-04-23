@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meta Ads Masterclass — HUSTLE ACADEMY</title>
+<link rel="stylesheet" href="assets/course.css">
+</head>
+<body data-course="meta">
+
+<aside class="sidebar" id="sidebar">
+  <a href="index.html" class="brand-row">
+    <div class="brand-mark">H</div>
+    <div>
+      <div class="brand-name">HUSTLE <span>ACADEMY</span></div>
+      <div class="brand-sub">Volver al hub ←</div>
+    </div>
+  </a>
+
+  <div class="course-meta">
+    <div class="course-title">Meta Ads<br>Masterclass</div>
+    <div class="course-prog">
+      <div class="prog-row"><span>Progreso</span><span id="progPct">0%</span></div>
+      <div class="prog-bar"><div class="prog-fill" id="progFill"></div></div>
+      <div class="prog-row prog-sub"><span id="progDone">0</span><span>de 15 módulos</span></div>
+    </div>
+  </div>
+
+  <nav class="modules" id="moduleNav"></nav>
+
+  <div class="sidebar-foot">
+    <button class="reset-btn" id="resetBtn">Reiniciar progreso</button>
+  </div>
+</aside>
+
+<main class="main" id="main">
+  <header class="main-top">
+    <button class="menu-btn" id="menuBtn" aria-label="Menú">☰</button>
+    <div class="breadcrumb">
+      <span>Curso</span><span class="sep">/</span>
+      <span>Meta Ads</span><span class="sep">/</span>
+      <span class="current" id="crumb">Bienvenida</span>
+    </div>
+    <div class="top-actions">
+      <button class="check-btn" id="checkBtn">
+        <span class="check-ico">○</span>
+        <span class="check-lbl">Marcar completado</span>
+      </button>
+    </div>
+  </header>
+
+  <article class="content" id="content"></article>
+
+  <footer class="main-foot">
+    <button class="nav-btn" id="prevBtn">← Anterior</button>
+    <div class="foot-n" id="footN">Módulo 1 de 15</div>
+    <button class="nav-btn next" id="nextBtn">Siguiente →</button>
+  </footer>
+</main>
+
+<script src="assets/course.js"></script>
+<script src="assets/meta-modules.js"></script>
+<script>initCourse(META_MODULES, 'meta');</script>
+</body>
+</html>
